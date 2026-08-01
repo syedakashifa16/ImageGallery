@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeAlpha Image Gallery</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Responsive Image Gallery</h1>
+        <p>HTML • CSS • JavaScript</p>
+
+        <button id="theme">🌙 Dark Mode</button>
+    </header>
+
+    <!-- Filter Buttons -->
+    <div class="buttons">
+
+        <button class="active" data-filter="all">All</button>
+
+        <button data-filter="nature">Nature</button>
+
+        <button data-filter="city">Cities</button>
+
+        <button data-filter="animal">Animals</button>
+
+    </div>
+
+    <!-- Search Box -->
+    <div class="search-box">
+        <input
+            type="text"
+            id="search"
+            placeholder="Search images..."
+        >
+    </div>
+
+    <!-- Gallery -->
+
+    <section class="gallery">
+
+        <!-- Nature -->
+
+        <div class="image nature" data-name="Lauterbrunnen Valley">
+
+            <i class="fa-solid fa-heart heart"></i>
+
+            <img src="images/nature1.jpeg" alt="Lauterbrunnen Valley">
+
+            <h3>Lauterbrunnen Valley</h3>
+
+        </div>
+
+        <div class="image nature" data-name="Kashmir">
+
+            <i class="fa-solid fa-heart heart"></i>
+
+            <img src="images/nature2.jpeg" alt="Kashmir">
+
+            <h3>Kashmir</h3>
+
+        </div>
+
+        <div class="image nature" data-name="Waterfall">
+
+            <i class="fa-solid fa-heart heart"></i>
+
+            <img src="images/nature3.jpeg" alt="Waterfall">
+
+            <h3>Waterfall</h3>
+
+        </div>
+
+        <!-- Cities -->
+
+        <div class="image city" data-name="New York">
+
+            <i class="fa-solid fa-heart heart"></i>
+
+            <img src="images/city1.jpeg" alt="New York">
+
+            <h3>New York</h3>
+
+        </div>
+
+        <div class="image city" data-name="Dubai">
+
+            <i class="fa-solid fa-heart heart"></i>
+
+            <img src="images/city2.jpeg" alt="Dubai">
+
+            <h3>Dubai</h3>
+
+        </div>
+
+        <div class="image city" data-name="South Korea">
+
+            <i class="fa-solid fa-heart heart"></i>
+
+            <img src="images/city3.jpeg" alt="South Korea">
+
+            <h3>South Korea</h3>
+
+        </div>
+
+        <!-- Animals -->
+
+        <div class="image animal" data-name="Tiger">
+
+            <i class="fa-solid fa-heart heart"></i>
+
+            <img src="images/animal1.jpeg" alt="Tiger">
+
+            <h3>Tiger</h3>
+
+        </div>
+
+        <div class="image animal" data-name="Lion">
+
+            <i class="fa-solid fa-heart heart"></i>
+
+            <img src="images/animal2.jpeg" alt="Lion">
+
+            <h3>Lion</h3>
+
+        </div>
+
+        <div class="image animal" data-name="Yak">
+
+            <i class="fa-solid fa-heart heart"></i>
+
+            <img src="images/animal3.jpeg" alt="Yak">
+
+            <h3>Yak</h3>
+
+        </div>
+
+    </section>
+
+    <!-- Lightbox -->
+
+    <div class="lightbox">
+
+        <span class="close">&times;</span>
+
+        <button class="prev">
+
+            <i class="fa-solid fa-chevron-left"></i>
+
+        </button>
+
+        <img class="lightbox-image" src="" alt="">
+
+        <button class="next">
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </button>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
